@@ -16,7 +16,7 @@ The focussing function $K(s)$ is a prescribed function -- the storage ring desig
 	K<0: \ \ x = a\ \cosh(\sqrt{-K}s+b)
 	\end{array}\right. \label{eq:2.32}
 \end{align}
-where $a$ and $b$ are constants in each segment -- and may be determined from the values of $x$ and $x'$ at the entrance to the segment (since $K$ is everywhere finite, $x$ and $x'$ must both be everywhere continuous -- and,in particular, at the boundary between the two segments).
+where $a$ and $b$ are constants in each segment -- and may be determined from the values of $x$ and $x'$ at the entrance to the segment (since $K$ is everywhere finite, $x$ and $x'$ must both be everywhere continuous -- and, in particular, at the boundary between the two segments).
 
 As an illustration suppose we consider the motion for a $K(s)$ like that shown for $K_x(s)$ in Fig.~\ref{fig:fig10}. Two possible trajectories are shown in (b) of Fig.~\ref{fig:fig11}. The first one is a trajectory which starts at $s_0$ with a unit displacement ($x_0 = 1$) but no slope ($x_0' = 0$); and the second starts at $s_0$ with zero displacement but with a unit slope ($x_0' = 1$). Each of them is made up of pieces described by one of the functions in \eqref{eq:2.32}. There are, of course, an infinite number of possible trajectories, depending on the initial conditions at $s_0$; but the two shown are of particular interest. The first one is called (for \textit{any} chosen $s_0$) the “cosine-like” trajectory associated with $s_0$ and is designated $C(s,s_0)$; the other one is the “sine-like” trajectory $S(s,s_0)$.
 
@@ -34,7 +34,7 @@ Now since Eq.~\eqref{eq:2.31} is linear in $x$, any linear combination of $C$ an
 	x(s) &= C(s,s_0)x_0 + S(s,s_0)x_0'\\
 	x'(s) &= C'(s,s_0)x_0 + S'(s,s_0)x_0'
 \end{align}
-where $C'$ and $S'$ are the derivations of $C$ and $S$ with respect to $s$; and $x_0$ and $x_0'$ are the values of $x$ and $x_0'$ at $s_0$.
+where $C'$ and $S'$ are the derivations of $C$ and $S$ with respect to $s$; and $x_0$ and $x_0'$ are the values of $x$ and $x'$ at $s_0$.
 
 It is often convenient to write the last two equations in a matrix notation. Let's let $\boldsymbol{x}(s)$ stand for the “vector” whose components are $x(s)$ and $x'(s)$;
 \begin{align}
@@ -43,6 +43,7 @@ It is often convenient to write the last two equations in a matrix notation. Let
 	x'(s)
 	\end{bmatrix}
 \end{align}
+
 Then we may write that
 \begin{align}
 	\boldsymbol{x}(s)=\boldsymbol{M}(s,s_0)\boldsymbol{x}(s_0)
@@ -54,10 +55,12 @@ in which $\boldsymbol{M}$ is the transfer matrix to $s$ from $s_0$, which depend
 	C'(s,s_0) & S'(s,s_0)
 	\end{bmatrix}\label{eq:2.37}
 \end{align}
+
 The transfer matrix for any span of $s$ can often be conveniently found in terms ofthe matrices for segments of the span, since for any $s_1$ between $s_0$ and $s$,
 \begin{align}
 	\boldsymbol{M}(s,s_0) = \boldsymbol{M}(s,s_1)\boldsymbol{M}(s_1,s_0)
 \end{align}
+
 The matrix for a segment which extends from $s_1$ to $s_2 = s_1 + \ell$ with a constant $K$ is given in Table~\ref{tab:tab1} for the three cases; $K > 0$, $K = 0$, and $K < 0$. They may be derived from the equations in \eqref{eq:2.32}.
 
 The transfer matrix method is useful when designing a ring, or in looking at special problems such as the initial trajectories at injection. It does not, however, provide the most convenient description of the general nature of the trajectories of stored electrons. For many purposes another method of describing the trajectories is more useful. It may be called the ``pseudo-harmonic'' description.
