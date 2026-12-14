@@ -8,6 +8,7 @@ Let’s turn now to the effects of gradient errors about the ideal closed orbit.
 	K(s)_{actual} = K(s)_{nominal} + \Delta K (s),
 \end{align}
 where we assume $\Delta K(s)$ to be a small quantity. The effect of the deviation $\Delta K(s)$ will be to change the betatron function from its nominal value $\beta(s)$ to some new value $\beta(s)+\Delta\beta(s)$. And the tune will be changed from its nominal value $\nu$ to some new value $\nu + \Delta\nu$. Generally the \emph{tune shift} $\Delta\nu$ is of more particular concern, because of the need to keep the operating point away from resonances.\\
+
 Since the evaluation of $\Delta\beta$ is a bit tedious, I shall not give a rigorous deviation
 here. I shall rather show how a simple calculation of $\Delta\nu$ can be made and then just write down the exact results for $\Delta\beta$ whose derivation can be found elsewhere\footnote{In any book on accelerators; see for example Ref. \cite{5} or \cite{7}.}.\\
 Suppose that there is a gradient error $\Delta K$ in only a small azimuthal interval $\Delta s$ at $s = 0$. Then as an electron passes $s = 0$ it will receive an extra angular kick $\Delta x'$ which is proportional to its displacement $x$. In fact, by Eq.~\eqref{eq:2.19},
@@ -46,6 +47,7 @@ The effect of the gradient error is mainly to shift the phase of the oscillation
 	\Delta\nu \approx -\dfrac{\Delta\varphi}{2\pi} = - \dfrac{\beta_n \Delta K \Delta s }{2\pi}.
 \end{align}
 The negative sign comes in because the total phase advance has been reduced.\\
+
 This result is actually too large by a factor of two. The reason is that we have calculated $\Delta \varphi$ for the special case of the electron arriving at $s = 0$ at the maximum
 of its oscillation. If the electron arrives at $s = 0$ with the phase $\varphi_0$, the phase
 shift $\Delta\varphi$ gets reduced by the factor $\cos^2\varphi_0$ - as you can easily check.
@@ -140,6 +142,7 @@ Notice that the tune shift is just proportional to the gradient error at any poi
 	\end{align*}
 \end{proof}
 For a more rigorous deduction, check Section~\ref{sec:dtune_grad_err}.\\
+
 If there is a gradient error $\Delta K(s)$ distributed around the ring, the total tune shift is
 \begin{align}\label{eq:2.104}
 	\Delta\nu = -\dfrac{1}{4\pi}\oint \beta(s) \Delta K(s) ds.
@@ -154,6 +157,7 @@ where, as usual,
 \begin{align*}
 	\varphi(s) = \int_0^s\dfrac{d\bar{s}}{\beta(\bar{s})}.
 \end{align*}
+
 Compare this result with the one obtained in Eq.~\eqref{eq:2.94} for the closed orbit distortions. The form is similar, but with two important differences.  First, while $\beta^{1/2}$ appears in the integral for the closed orbit displacements, the first power of $\beta$ appears in the integral for $\Delta\beta$. Second, notice that the argument of the sine factor in the denominator is now $2\pi\nu$ instead of $\pi\nu$. The resonant “blow-up” of $\Delta\beta$ occurs at both integral and half integral values of $\nu$. The gradient errors introduce
  a new set of resonances in the operating diagram of $\nu_x$ versus $\nu_y$, which must be avoided in a working storage ring.
 The tune shift $\Delta\nu$ comes, of course, from the change in the betatron function. From the definition of $\nu$, Eq.~\eqref{eq:2.60}, we can write that
