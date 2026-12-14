@@ -13,9 +13,11 @@ When there are field errors, the design orbit is no longer a possible trajectory
 	x = x_c + x_\beta,
 \end{align}
 where $x_c$ is the displacement of the disturbed closed orbit from the ideal one, and $x_\beta$ is the “free” betatron oscillation about the disturbed closed orbit.\\
+
 If the closed orbit displacements are small, our assumed linearity of the field variations means that the betatron oscillations are the same with respect to the disturbed closed orbit as they would be with respect to the design orbit. We may therefore, consider separately the distortions
  of the closed orbit caused by field errors and the disturbances to the betatron oscillations
  caused by gradient errors. And we may interpret Eq. \eqref{eq:2.83} as a superposition of the closed orbit distortion $x_c$ and a free betatron oscillation $x_\beta$ that is calculated with respect to the design orbit by the methods we have been using until now.\\
+
 Let’s look first at the effect of the field errors. Suppose we begin by considering the effect of a field error which exists only in a small azimuthal interval $\Delta s$, which we may as well place at $s = 0$. In passing through $\Delta s$ the displacement $x$ is unchanged, but the slope $x'$ change by the amount
 \begin{align*}
 	\Delta x' = - \dfrac{ec\Delta B}{E_0}\Delta s,
@@ -33,6 +35,7 @@ equation of motion for $x_c$ by adding this new force term to the usual equation
 \end{align}
 The displacement $x_c$ of the disturbed closed orbit is the solution of this equation
 that is single valued at each physical azimuth.\\
+
 We may make an estimate of the effect of a localized field error at $s = 0$ by using the approximate harmonic form of the betatron motion described in Section \ref{sec:2.9}. Think for the moment of an electron that is traveling along the design orbit - so that its slope $x'$ is zero. When it arrives at $s = 0$ its slope is suddenly changed to $\Delta x'$. See Fig. \ref{fig:fig21}. After $s = 0$ there is no field error (for one full revolution) so the electron begins to oscillate about the ideal orbit with the amplitude
 \begin{align}\label{eq:2.86}
 	b = \lambda \Delta x' = -\lambda \Delta G \Delta s.
@@ -98,9 +101,11 @@ The displacement of the disturbed closed orbit is then
 \end{align}
 The form of the amplitude invariant $a$ displays the two most interesting features of the disturbed closed orbit. Notice first, that the displacement of the closed orbit is everywhere
  proportional to the ``strength'' $\Delta G \Delta s$ of the field error, \emph{and to the root of} $\beta(0)$, \emph{the magnitude of the betatron function at the location of the perturbation}. You see why one may consider that $\beta(s)$ or more precisely $\zeta(s) = \sqrt{\beta(s)}$ - is a measure of the ``sensitivity'' to disturbances.\\
-Second, notice that the denominator of $a$ goes toward zero, and $x_c$ becomes, therefore, very large whenever the tune $\nu$ approaches an integer. It is this behavior which was referred
+
+ Second, notice that the denominator of $a$ goes toward zero, and $x_c$ becomes, therefore, very large whenever the tune $\nu$ approaches an integer. It is this behavior which was referred
  to earlier as an integral resonance which must be avoided in choosing the operating point $(\nu_x, \nu_y)$.\\
-Notice that the displacement of the closed orbit at the location of the error has a particularly
+
+ Notice that the displacement of the closed orbit at the location of the error has a particularly
  simple form. You just set $s = 0$ in Eq. \eqref{eq:2.92}, or generalizing to an error $\Delta G$ located in $\Delta s$ at an arbitrary azimuth, say $s_1$, you get
  \begin{align}
 	x_c(s_1) = -\Delta G \Delta s \dfrac{\beta{(s_1)}}{2 \tan\pi\nu}.
@@ -119,7 +124,7 @@ However, we cannot sum over all $\Delta \bar{s}$ to obtain the total disturbed c
 \end{align*}
 and for $s \in [\bar{s},\bar{s}+L[$,
 \begin{align*}
-\cos(|\varphi(s) - \varphi(\bar{s})| - \pi\nu) = \cos(\varphi(s) - \varphi(\bar{s}) - \pi\nu)
+\cos(|\varphi(s) - \varphi(\bar{s})| - \pi\nu) = \cos(\varphi(s) - \varphi(\bar{s}) - \pi\nu).
 \end{align*}
 Finally, we can add up all contributions, obtaining thus, for $s \in [0,L[$,
 \begin{align}\label{eq:2.94}
@@ -127,6 +132,7 @@ Finally, we can add up all contributions, obtaining thus, for $s \in [0,L[$,
 \end{align}
 If we have a known field deviation $\Delta G(s)$, this equation will (with $\beta(s)$ and $\nu$ taken as their undisturbed values) give us the form of the displaced closed orbit.\\
 If the field deviations are true ``errors'' with an unknown statistical distribution, a more complex statistical analysis must be made to arrive at a statistical estimate of $x_c$. I shall not go into that subject here.\\
+
 As mentioned earlier the total displacement from the ideal orbit is the sum of $x_c$ and a free betatron oscillation. In the following sections I shall ignore $x_c$ with the understanding
  that it must always be added in, when one wishes to find the total displacement of a trajectory
  from the design orbit.
@@ -137,19 +143,17 @@ As mentioned earlier the total displacement from the ideal orbit is the sum of $
 
  The orbit distortion in the presence of localized field errors $\Delta G(s_j)$ at different positions $s_j$ along the ring is given by:
 	\begin{align*}
-		u_c(s_i) = \dfrac{\sqrt{\beta_u(s_i)}}{2\sin\pi\nu} \sum_j \Delta G({s}_j) \sqrt{\beta_u({s}_j)}\cos\{ |\varphi(s_i) - \varphi({s}_j)| - \pi\nu \} \Delta s_j,
+		u_c(s_i) = \dfrac{\sqrt{\beta_u(s_i)}}{2\sin\pi\nu} \sum_j \Delta G({s}_j) \sqrt{\beta_u({s}_j)}\cos\{ |\varphi(s_i) - \varphi({s}_j)| - \pi\nu_u \} \Delta s_j,
 	\end{align*}
 	where $u$ may represent the $x$ or $y$ coordinate.  The orbit distortions $\Delta u(s_i)$ can be measured in localized positions $s_i$, where BPMs are installed, and localized dipolar fields $\Delta G(s_j)$ (typically called ``kicks'') can be created by the correctors, also in localized positions $s_j$. The above equation can be cast in the form $\Delta u_i = \sum_{j} M_{ij}^{uu} \Delta \theta_{j}^u$ (identifying $\Delta \theta_{j}^u = \Delta G(s_j) \Delta s_j$). Therefore, one can define the orbit response matrix, whose elements can be recognized as:
  \begin{align}
  M_{ij}^{uu} = \dfrac{\sqrt{\beta_{u}(s_i)\beta_{u}(s_j)}}{2\sin\left(\pi\nu_{u}\right)}\cos\left( |\varphi_{u}(s_i) - \varphi_{u}(s_j)| - \pi\nu_{u} \right).
  \end{align}
-
  The orbit distortions measurements and the kick variations can be sorted in vectors as
  \begin{align*}
 	 \Delta \vec{u} &= \left(\Delta x_1, \ldots, \Delta x_{\mathrm{N}_{\mathrm{BPM}}}, \Delta y_1, \ldots, \Delta y_{\mathrm{N}_{\mathrm{BPM}}}\right), \\
 	 \Delta \vec{\theta} &= \left(\Delta \theta_1^x, \ldots, \Delta \theta_{\mathrm{N}_{\mathrm{CH}}}^x, \Delta \theta_1^y, \ldots, \Delta \theta_{\mathrm{N}_{\mathrm{CV}}}^y\right).
  \end{align*}
-
  $\mathrm{N}_{\mathrm{BPM}}$ is the number of BPMs, $\mathrm{N}_{\mathrm{CH}}$ is the number of horizontal correctors (CH) and $\mathrm{N}_{\mathrm{CV}}$ is the number of vertical correctors (CV). In this vectorial form, the orbit distortion created by the kicks variation is given by $\Delta \vec{u} = \mathbf{M} \Delta \vec{\theta}$, and the orbit response matrix has dimension $2 \mathrm{N}_{\mathrm{BPM}} \times \left(\mathrm{N}_{\mathrm{CH}} + \mathrm{N}_{\mathrm{CV}}\right)$.
 
  Suppose that the BPMs measure the orbit distortion $\vec{u}_{\mathrm{d}}$. With the correctors it is possible to produce an orbit variation that minimizes the 2-norm of the residual orbit. From the minimization of $||\vec{u}_{\mathrm{d}} - \mathbf{M}\Delta \vec{\theta}||^2$ with respect to $\Delta\vec{\theta}$, the required kick variations are $\Delta \vec{\theta} = -\mathbf{M}^{-1}\vec{u}_{\mathrm{d}}$. The orbit response matrix may be non-square and in these cases the symbol $\mathbf{M}^{-1}$ must be viewed as a pseudo-inverse. Since the actual problem may be non-linear, the corrections must be calculated and applied iteratively until convergence.
